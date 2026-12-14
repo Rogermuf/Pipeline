@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Detector de Fraude</title>
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+
+  <header>
+    <h1>Detector de transacciones fraudulentas</h1>
+    <p>
+      Esta aplicación usa un <b>árbol de decisión</b> entrenado con el dataset
+      <i>IEEE-CIS Fraud Detection</i>. Ingresa los datos de una transacción con tarjeta
+      y el modelo estimará la <b>probabilidad de que sea fraude</b>.
+    </p>
+  </header>
+
+  <main>
+    <form id="formulario">
+      <h2>Datos de la transacción</h2>
+
+      <label>Monto (USD) *
+        <input type="number" name="TransactionAmt" step="0.01" min="0.01" required>
+      </label>
+
+      <label>Hora del día (0-23) *
+        <input type="number" name="hora_aprox" min="0" max="23" required>
+      </label>
+
+      <label>Tipo de producto
+        <select name="ProductCD">
+          <option value="">(sin dato)</option>
+          <option>W</option><option>C</option><option>R</option><option>H</option><option>S</option>
+        </select>
+      </label>
+
+      <label>Red de la tarjeta
+        <select name="card4">
+          <option value="">(sin dato)</option>
+          <option>visa</option><option>mastercard</option>
+          <option>american express</option><option>discover</option>
+        </select>
+      </label>
+
+      <label>Tipo de tarjeta
+        <select name="card6">
+          <option value="">(sin dato)</option>
+          <option>credit</option><option>debit</option>
+        </select>
+      </label>
+
+      <label>Correo del comprador
+        <select name="P_emaildomain">
+          <option value="">(sin dato)</option>
+          <option>gmail</option><option>yahoo</option><option>microsoft</option>
+          <option>apple</option><option>aol</option><option>anonymous</option>
+          <option>isp_us</option><option>otros</option>
+        </select>
+      </label>
+
+      <label>Verificación M4
+        <select name="M4">
+          <option value="">(sin dato)</option>
+          <option>M0</option><option>M1</option><option>M2</option>
+        </select>
+      </label>
+
+      <label>Tipo de dispositivo
+        <select name="DeviceType">
+          <option value="">(sin dato)</option>
+          <option>mobile</option><option>desktop</option>
+        </select>
+      </label>
+
+      <label>Sistema operativo
+        <select name="id_30">
+          <option value="">(sin dato)</option>
+          <option>windows</option><option>ios</option><option>android</option>
+          <option>mac os x</option><option>linux</option><option>otros</option>
+        </select>
+      </label>
+
+      <label>Navegador
+        <select name="id_31">
+          <option value="">(sin dato)</option>
+          <option>chrome</option><option>mobile safari</option><option>safari</option>
+          <option>edge</option><option>firefox</option><option>ie</option>
+          <option>samsung</option><option>otros</option>
+        </select>
+      </label>
+
+      <label class="check">
+        <input type="checkbox" name="tiene_identidad"> Tiene información de identidad / dispositivo
+      </label>
+
+      <button type="submit">Predecir</button>
+    </form>
+
+    <section id="resultado">
+      <h2>Resultado</h2>
+      <p>Completa el formulario y presiona <b>Predecir</b>.</p>
+    </section>
+  </main>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>

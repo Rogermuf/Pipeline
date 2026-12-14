@@ -1,0 +1,143 @@
+/* 1. Página general */
+body {
+  font-family: Arial, sans-serif;
+  background: #f0f2f5;
+  max-width: 700px;
+  margin: 30px auto;
+  padding: 0 16px;
+  color: #222;
+}
+
+/* 2. Cajas blancas (encabezado, formulario, resultado) */
+header, form, #resultado {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* 3. Campos del formulario */
+label {
+  display: block;
+  margin-top: 12px;
+  font-weight: bold;
+}
+input, select {
+  width: 100%;
+  padding: 8px;
+  margin-top: 4px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  box-sizing: border-box;
+}
+input[type="checkbox"] {
+  width: auto;
+}
+
+/* 4. Botón */
+button {
+  margin-top: 20px;
+  width: 100%;
+  padding: 12px;
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+}
+button:hover {
+  background: #1d4ed8;
+}
+
+/* 5. Colores del resultado (los pone el JavaScript) */
+.fraude   { border-left: 8px solid #dc2626; }
+.legitima { border-left: 8px solid #16a34a; }
+.fraude .veredicto   { color: #dc2626; }
+.legitima .veredicto { color: #16a34a; }
+.veredicto {
+  font-size: 28px;
+  font-weight: bold;
+  margin: 8px 0;
+}
+
+/* 6. Texto preformateado (el JSON) */
+pre {
+  background: #1e1e1e;
+  color: #d4d4d4;
+  padding: 12px;
+  border-radius: 6px;
+  overflow-x: auto;
+}/* 1. Página general */
+body {
+  font-family: Arial, sans-serif;
+  background: #f0f2f5;
+  max-width: 700px;
+  margin: 30px auto;
+  padding: 0 16px;
+  color: #222;
+}
+
+/* 2. Cajas blancas (encabezado, formulario, resultado) */
+header, form, #resultado {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* 3. Campos del formulario */
+label {
+  display: block;
+  margin-top: 12px;
+  font-weight: bold;
+}
+input, select {
+  width: 100%;
+  padding: 8px;
+  margin-top: 4px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  box-sizing: border-box;
+}
+input[type="checkbox"] {
+  width: auto;
+}
+
+/* 4. Botón */
+button {
+  margin-top: 20px;
+  width: 100%;
+  padding: 12px;
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+}
+button:hover {
+  background: #1d4ed8;
+}
+
+/* 5. Colores del resultado (los pone el JavaScript) */
+.fraude   { border-left: 8px solid #dc2626; }
+.legitima { border-left: 8px solid #16a34a; }
+.fraude .veredicto   { color: #dc2626; }
+.legitima .veredicto { color: #16a34a; }
+.veredicto {
+  font-size: 28px;
+  font-weight: bold;
+  margin: 8px 0;
+}
+
+/* 6. Texto preformateado (el JSON) */
+pre {
+  background: #1e1e1e;
+  color: #d4d4d4;
+  padding: 12px;
+  border-radius: 6px;
+  overflow-x: auto;
+}
